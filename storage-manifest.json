@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "collection": {
+    "imageUri": "ar://y4hgiEWyoCt9enhQBkI49MbDzkIUZfn76NJPF_dzl1Q",
+    "imageTransactionId": "y4hgiEWyoCt9enhQBkI49MbDzkIUZfn76NJPF_dzl1Q",
+    "metadataUri": "ar://aotY1Hr8jnJ6CLq8o9PJMSW11uXpZyqJZ8W3qPJ-_HI",
+    "metadataTransactionId": "aotY1Hr8jnJ6CLq8o9PJMSW11uXpZyqJZ8W3qPJ-_HI",
+    "metadataSha256": "1d5974678546b04c888a9a13b33955f8cf666bec1646ec612872b8298f0c5f18",
+    "uploadedAt": "2026-07-20T20:26:53.349Z"
+  },
+  "artworks": [
+    {
+      "slug": "100000000",
+      "artworkSha256": "427d19aa89355913e15dc628beace7afa30120944c7d6264459ba71c02f21c27",
+      "imageUri": "ar://8kdoTqX4jLrBK6Q2C6KJeWHFpAEnjNpHX3ZOt23tIzk",
+      "imageTransactionId": "8kdoTqX4jLrBK6Q2C6KJeWHFpAEnjNpHX3ZOt23tIzk",
+      "metadataSha256": "4d49018e4c87c81daff1dedca6919762d33f4c3d664b31a2e7a74b7d1afe8c58",
+      "metadataUri": "ar://NQhvrfWabHLZ7szUgaiDd1qkRtggYL9ntE-jC_i3JDc",
+      "metadataTransactionId": "NQhvrfWabHLZ7szUgaiDd1qkRtggYL9ntE-jC_i3JDc",
+      "contentType": "image/png",
+      "uploadedAt": "2026-07-20T20:26:55.820Z"
+    },
+    {
+      "slug": "burrito",
+      "artworkSha256": "99a0f997388f0c78fc5e076db02ebb2ca5cc4beec9993283d711a2dd1bc1d351",
+      "imageUri": "ar://F-XGVL6MCYkv8OBd2HEyb8sFqTaNLsDmsnksEIUDrzE",
+      "imageTransactionId": "F-XGVL6MCYkv8OBd2HEyb8sFqTaNLsDmsnksEIUDrzE",
+      "metadataSha256": "7db6ca0eae57d3e9fee5ca5ddda1f3f1ba097c61fd6d8f9ff63e0e86b9a0d426",
+      "metadataUri": "ar://54UAQ3aLrZqDAxqVqEGMadHRuO1IroOrEA3zgqYaYK8",
+      "metadataTransactionId": "54UAQ3aLrZqDAxqVqEGMadHRuO1IroOrEA3zgqYaYK8",
+      "contentType": "image/png",
+      "uploadedAt": "2026-07-20T20:26:58.286Z"
+    },
+    {
+      "slug": "burrito-2",
+      "artworkSha256": "50e2ff93b2f8772229bc12dde86e04e109d722a16b24496e62c116e27fd7b2cf",
+      "imageUri": "ar://HRP71iouK3HdMBuav7qk0o6tK32e4D0bRYHJsFpwHMA",
+      "imageTransactionId": "HRP71iouK3HdMBuav7qk0o6tK32e4D0bRYHJsFpwHMA",
+      "metadataSha256": "a027cca8140614fbdaa04206b986f58c0f2c8b46dbf928a5e4ee4f5ea44fcc11",
+      "metadataUri": "ar://VTFFS-waNrPlTGBvVBgeifN6nGHWJ7Tagk2ySu1Ot_M",
+      "metadataTransactionId": "VTFFS-waNrPlTGBvVBgeifN6nGHWJ7Tagk2ySu1Ot_M",
+      "contentType": "image/jpeg",
+      "uploadedAt": "2026-07-20T20:26:58.637Z"
+    },
+    {
+      "slug": "hair",
+      "artworkSha256": "b9b18e4a9ac9da9c400e26ef0e0f2c49446661eb5b41af2d4d100fea1442f991",
+      "imageUri": "ar://aYv4ESpMYZVY7I2iw5WSuTaTOHTzhGu3XFiYHUZ1bq0",
+      "imageTransactionId": "aYv4ESpMYZVY7I2iw5WSuTaTOHTzhGu3XFiYHUZ1bq0",
+      "metadataSha256": "012b3d57528bf4b670b5cc396c2ca13eb55ea99e8c9a942544a8a1917b82ea4e",
+      "metadataUri": "ar://vlLRy6OLNY1HQ-TLP3hfM2sbU09GiNXXyCDlOaBXxNw",
+      "metadataTransactionId": "vlLRy6OLNY1HQ-TLP3hfM2sbU09GiNXXyCDlOaBXxNw",
+      "contentType": "image/png",
+      "uploadedAt": "2026-07-20T20:27:01.144Z"
+    },
+    {
+      "slug": "poop",
+      "artworkSha256": "67dd3af42e0d8d15125418cec4a8e77f6f86f568f785717a289ce1124f6c1303",
+      "imageUri": "ar://GL90pjjgBMY82PFvsmHqNYslumsoRq2Cprq1GpcpFQ8",
+      "imageTransactionId": "GL90pjjgBMY82PFvsmHqNYslumsoRq2Cprq1GpcpFQ8",
+      "metadataSha256": "94f9bfcf3ec66ac41c5eace2e797588ca777a70f53671343ba408edafadf778c",
+      "metadataUri": "ar://1OtO41qF35cipTQrLz09_rxbj-YqlZoqTfO4Qy7wD1U",
+      "metadataTransactionId": "1OtO41qF35cipTQrLz09_rxbj-YqlZoqTfO4Qy7wD1U",
+      "contentType": "image/png",
+      "uploadedAt": "2026-07-20T20:27:11.049Z"
+    },
+    {
+      "slug": "butt-2",
+      "artworkSha256": "cdbced7c9837035e937e1293fd0e766170488221a0c865e2a3038f9ad7337eb5",
+      "imageUri": "ar://JHm7cM9WGD8gmB-2lLzmvveEBXEXvv7Q_QBntnPjCQk",
+      "imageTransactionId": "JHm7cM9WGD8gmB-2lLzmvveEBXEXvv7Q_QBntnPjCQk",
+      "metadataSha256": "e97eacd58a50636d1ffae9d5e5cc5234ad69b8ec333c68b6ce298c30e1c7b218",
+      "metadataUri": "ar://CLz0f0oYWeNKFcwexLe27KS_qiStiuGAhjzbN0QA2vo",
+      "metadataTransactionId": "CLz0f0oYWeNKFcwexLe27KS_qiStiuGAhjzbN0QA2vo",
+      "contentType": "image/png",
+      "uploadedAt": "2026-07-20T20:27:17.686Z"
+    }
+  ]
+}

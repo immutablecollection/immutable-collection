@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "collection": {
+    "name": "Immutable",
+    "description": "",
+    "artist": "",
+    "externalUrl": "",
+    "twitterUrl": "",
+    "collectionImageFile": ""
+  },
+  "artworks": [
+    {
+      "slug": "artwork-slug",
+      "title": "",
+      "description": "",
+      "imageFile": "example.png",
+      "edition": "1/1",
+      "artist": "",
+      "creationDate": "",
+      "contentType": "image/png",
+      "externalUrl": "",
+      "twitterUrl": "",
+      "statement": "",
+      "license": "",
+      "copyright": "",
+      "attributes": []
+    }
+  ]
+}

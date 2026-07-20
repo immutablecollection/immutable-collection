@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "collection": {
+    "name": "Immutable",
+    "description": "1/1 digital artifacts.",
+    "artist": "Immutable Collection",
+    "externalUrl": "",
+    "twitterUrl": "https://x.com/immutablecollec",
+    "collectionImageFile": "immutable-logo.png"
+  },
+  "artworks": [
+    { "slug": "100000000", "title": "$100000000", "description": "$100000000", "imageFile": "$100000000.png", "edition": "1/1", "artist": "", "creationDate": "", "contentType": "image/png", "externalUrl": "", "twitterUrl": "", "statement": "", "license": "", "copyright": "", "attributes": [] },
+    { "slug": "burrito", "title": "Burrito", "description": "Burrito", "imageFile": "burrito.png", "edition": "1/1", "artist": "", "creationDate": "", "contentType": "image/png", "externalUrl": "", "twitterUrl": "", "statement": "", "license": "", "copyright": "", "attributes": [] },
+    { "slug": "burrito-2", "title": "Burrito #2", "description": "Burrito #2", "imageFile": "burrito 2.jpg", "edition": "1/1", "artist": "", "creationDate": "", "contentType": "image/jpeg", "externalUrl": "", "twitterUrl": "", "statement": "", "license": "", "copyright": "", "attributes": [] },
+    { "slug": "hair", "title": "Hair", "description": "Hair", "imageFile": "hair.png", "edition": "1/1", "artist": "", "creationDate": "", "contentType": "image/png", "externalUrl": "", "twitterUrl": "", "statement": "", "license": "", "copyright": "", "attributes": [] },
+    { "slug": "poop", "title": "Poop", "description": "Poop", "imageFile": "poop.png", "edition": "1/1", "artist": "", "creationDate": "", "contentType": "image/png", "externalUrl": "", "twitterUrl": "", "statement": "", "license": "", "copyright": "", "attributes": [] },
+    { "slug": "butt-2", "title": "Butt #2", "description": "Butt #2", "imageFile": "butt 2.png", "edition": "1/1", "artist": "", "creationDate": "", "contentType": "image/png", "externalUrl": "", "twitterUrl": "", "statement": "", "license": "", "copyright": "", "attributes": [] }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "name": "immutable-art-minting",
+  "version": "0.1.0",
+  "description": "Minimal Ethereum ERC-721 workflow for the Immutable 1/1 art collection",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "tsc --noEmit",
+    "setup:foundry": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/setup-foundry.ps1",
+    "test": "tsx --test test/io.test.ts test/mainnet-confirmation.test.ts test/metadata.test.ts",
+    "test:contracts": ".\\.tools\\foundry\\forge.exe test -vvv",
+    "test:all": "npm run build && npm test && npm run test:contracts",
+    "audit": "tsx src/cli.ts audit",
+    "stage": "tsx src/cli.ts stage",
+    "validate": "tsx src/cli.ts validate",
+    "upload": "tsx src/cli.ts upload",
+    "deploy:sepolia": "tsx src/cli.ts deploy --network sepolia",
+    "deploy:mainnet": "tsx src/cli.ts deploy --network mainnet",
+    "mint:sepolia": "tsx src/cli.ts mint --network sepolia",
+    "mint:mainnet": "tsx src/cli.ts mint --network mainnet",
+    "verify:sepolia": "tsx src/cli.ts verify --network sepolia",
+    "verify:mainnet": "tsx src/cli.ts verify --network mainnet"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "5.6.1",
+    "arweave": "1.15.7",
+    "dotenv": "17.2.1",
+    "file-type": "21.3.4",
+    "image-size": "2.0.2",
+    "viem": "2.55.4",
+    "zod": "4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "24.0.15",
+    "tsx": "4.23.1",
+    "typescript": "7.0.2"
+  }
+}

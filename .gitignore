@@ -1,0 +1,17 @@
+node_modules/
+dist/
+out/
+cache/
+broadcast/
+.tools/
+.env
+.env.*
+!.env.example
+.state/
+staging/
+generated-metadata/
+*.keypair.json
+*.secret.json
+wallet*.json
+arweave*.json
+*.jwk.json
